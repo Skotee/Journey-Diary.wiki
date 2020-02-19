@@ -1,1 +1,1 @@
-Welcome to the Journey-Diary wiki!
+Welcome to the Journey-Diary wiki! Wiki
