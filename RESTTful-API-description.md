@@ -152,7 +152,7 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 Each user may have 0 or more journeys. Users can write and read their journeys. 
 
 
-![alt text](uploads/schema_global_desc.png)
+![alt text](https://github.com/Skotee/Journey-Diary/blob/master/uploads/schema_concepts.png)
 
 ***Diagram which shows easily the relations among concepts.***
 
