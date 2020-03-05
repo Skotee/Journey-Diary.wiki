@@ -139,9 +139,8 @@ Journey's model
 
 Day's model
 
-| Name                  | Type           | Restrictions                  | Description                                           | Characteristics              | Links                 |
-|-----------------------|----------------|-------------------------------|-------------------------------------------------------|------------------------------|-----------------------|
-
+| Name                  | Type           | Restrictions                  | Description                  | Characteristics       | Links                 |
+|-----------------------|----------------|-------------------------------|------------------------------|-----------------------|-----------------------|
 | ID                    | Integer        |                       | Id of the day                                         | Unique, default value        | Primary key           |
 | JOURNEY_ID            | Integer        |                       | Id of the journey, each day is related to one journey | Not Unique        | Foreign key           |
 | DATE                  | Date           |                | Day’s date                                            | Not unique, no default value |                       |
