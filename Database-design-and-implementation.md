@@ -124,9 +124,8 @@ User's model
 
 | Name                  | Type           | Restrictions                  | Description                  | Characteristics       | Links                 |
 |-----------------------|----------------|-------------------------------|------------------------------|-----------------------|-----------------------|
-| Name of the attribute | Attribute type | Values that the type can take | Description of the attribute | Uniquenes, default... | keys and foreign keys |
-| ID                    | Integer        | 		                 | user’s id number             | Unique                | Primary key           |
-| USERNAME              | String         | max size : 15                 | user’s username              | Unique                |                       |
+| ID                    | Integer        | 		                 | user’s id number             | Unique   , default value             | Primary key           |
+| USERNAME              | String         | max size : 15                 | user’s username              | Not unique                |                       |
 | PASSWORD              | String         | max size : 15                 | user’s password              | Not unique            |                       |
 | EMAIL                 | String         | max size : 50                 | user’s email address         | Unique                |                       |
 
@@ -134,28 +133,26 @@ Journey's model
 
 | Name                  | Type           | Restrictions                  | Description                  | Characteristics       | Links                 |
 |-----------------------|----------------|-------------------------------|------------------------------|-----------------------|-----------------------|
-| Name of the attribute | Attribute type | Values that the type can take | Description of the attribute | Uniquenes, default... | keys and foreign keys |
 | ID                    | Integer        |                     | journey’s id number          | Unique, default value | Primary key           |
-| USER_ID               | Integer        |                      | user’s id number             | Unique                | Foreign key           |
+| USER_ID               | Integer        |                      | user’s id number             | Not unique                | Foreign key           |
 | TITLE                 | String         | max size : 15                 | user’s password              | Not unique            |                       |
 
 Day's model
 
 | Name                  | Type           | Restrictions                  | Description                                           | Characteristics              | Links                 |
 |-----------------------|----------------|-------------------------------|-------------------------------------------------------|------------------------------|-----------------------|
-| Name of the attribute | Attribute type | Values that the type can take | Description of the attribute                          | Uniquenes, default...        | keys and foreign keys |
+
 | ID                    | Integer        |                       | Id of the day                                         | Unique, default value        | Primary key           |
-| JOURNEY_ID            | Integer        |                       | Id of the journey, each day is related to one journey | Unique, default value        | Foreign key           |
-| DATE                  | Date           |                | Day’s date                                            | not unique, no default value |                       |
+| JOURNEY_ID            | Integer        |                       | Id of the journey, each day is related to one journey | Not Unique        | Foreign key           |
+| DATE                  | Date           |                | Day’s date                                            | Not unique, no default value |                       |
 | DESCRIPTION           | String         | size : 100 00                 | Article for this day                                  | not unique, no default value |                       |
 
 Image's model
 
 | Name                  | Type           | Restrictions                  | Description                                                                 | Characteristics              | Links                 |
 |-----------------------|----------------|-------------------------------|-----------------------------------------------------------------------------|------------------------------|-----------------------|
-| Name of the attribute | Attribute type | Values that the type can take | Description of the attribute                                                | Uniquenes, default...        | keys and foreign keys |
 | ID                    | Integer        |                   | ID of the image                                                             | Unique, default value        | Primary key           |
-| DAY_ID                | Integer        |                  | ID of the day that is linked to this image,  one image is linked to one day | Unique, no default value     | Foreign key           |
+| DAY_ID                | Integer        |                  | ID of the day that is linked to this image,  one image is linked to one day | Not unique     | Foreign key           |
 | EXTENSION             | Varchar(5)     | max size : 3                  | Extension of the image                                                      | not unique, no default       |                       |
 
 ## Database implementation
