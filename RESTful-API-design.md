@@ -267,6 +267,33 @@ Explain briefly how your API meets REST principles. Focus specially in the four 
 </details>
 
 ---
+**How our API meets Uniform Interface principle:**
+Every API uses the same methods with the same meanings.. Each method in this interface operates on one and only one resource. The syntax and the meaning of each method do not change from application to application or from resource to resource. 
+
+** How our API meets Addressability principle:**
+ Exposes the interesting aspects of its data set as resources 
+– Each resource is exposed using its URI 
+– The URI can be copied, pasted and distributed 
+–Example: api/users/{user} refers to the information of the user
+ • I can send this URI by email, and the receiver can access this information by copying this URI into his browser 
+
+**How our API meets Connectedness principle:**
+Every resource representation contains links to another resources
+
+
+**How our API meets Statelessness principle:**
+Each request from client to server must contain all of the information necessary to understand the request, and cannot take advantage of any stored context on the server. Session state is therefore kept entirely on the client.
+Every HTTP request happens in complete isolation
+–Server never operates based on information from previous requests, SERVER DOES NOT STORE APPLICATION STATE
+•Eg : In a photo album application if I am in picture 3 ” I cannot request the “ next picture ” but picture 4
+–Server considers each client request in isolation and in terms of the current resource state. However it provides information on which are the future states.
+–Client handles the application workflow
+Statelessness in WWW
+•Originally the WWW is statless
+–GET an URL always should return same website
+•Multiple applications needs state information (login, last accessed, visited pages)
+–Cookies
+–Session id in URL
 
 ---
 <details>
