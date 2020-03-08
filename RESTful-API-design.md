@@ -271,6 +271,7 @@ Explain briefly how your API meets REST principles. Focus specially in the four 
 Every API uses the same methods with the same meanings.. Each method in this interface operates on one and only one resource. The syntax and the meaning of each method do not change from application to application or from resource to resource. 
 
 ** How our API meets Addressability principle:**
+
  Exposes the interesting aspects of its data set as resources 
 – Each resource is exposed using its URI 
 – The URI can be copied, pasted and distributed 
