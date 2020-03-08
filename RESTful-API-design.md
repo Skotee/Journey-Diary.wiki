@@ -113,17 +113,21 @@ You can get a maximum of 2.5 points after completing this section.
 
 ---
 
-:pencil2: *This table might serve you as a guide*
-
-|  Resource name       | Resource url | Resource description |
-|:-------------------: |:------------:|:--------------------:|
-|Resource Name 1       |              |                      |
-|Resource Name 2       |              |                      |
+| Resource         | URI                                                            | GET | POST | PUT | DELETE |
+|------------------|----------------------------------------------------------------|-----|------|-----|--------|
+| users collection | /api/users/                                                    | X   | X    | -   | -      |
+| user item        | /api/users/{user}/                                             | X   | -    | X   | X      |
+| journeys by user | /api/users/{user}/journeys/                                    | X   | X    | -   | -      |
+| journey item     | /api/users/{user}/journeys/{journey}/                          | X   | -    | X   | X      |
+| day item         | /api/users/{user}/journeys/{journey}/days/{day}/               | X   | -    | X   | X      |
+| days by journey  | /api/users/{user}/journeys/{journey}/days                      | X   | X    | -   | -      |
+| image item       | /api/users/{user}/journeys/{journey}/days/{day}/images/{image} | X   | -    | X   | X      |
+| images by day    | /api/users/{user}/journeys/{journey}/days/{day}/images         | X   | X    | -   | -      |
 
 
 :pencil2: *Draw here your state machine diagram*
 
-
+![API State Diagram](https://i.imgur.com/Pl5MFsq.png)
 
 ## Uniform interface
 
@@ -159,15 +163,16 @@ You can get a maximum of 0.75 points after completing this section.
 
 ___
 
-:pencil2: *This table might serve you as a guide*
-
-|         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
-|:------: |:------:|:-----:|:-------:|:------:|:--------:|
-|Resource Name 1|||||| 
-|Resource Name 2||||||  
-|Resource Name 3||||||  
-|Resource Name 4|||||| 
-|Resource Name 5||||||  
+| Resource         | URI                                                            | GET                                                                                         | POST                                                               | PUT                                                                                    | DELETE                                                                           |
+|------------------|----------------------------------------------------------------|---------------------------------------------------------------------------------------------|--------------------------------------------------------------------|----------------------------------------------------------------------------------------|----------------------------------------------------------------------------------|
+| users collection | /api/users/                                                    | Return a list of users                                                                      | Create a user                                                      | -                                                                                      | -                                                                                |
+| user item        | /api/users/{user}/                                             | Return informations about the user with the corresponding Id                                | -                                                                  | Modify informations about the user                                                     | Delete the user with the corresponding Id of User                                |
+| journeys by user | /api/users/{user}/journeys/                                    | Return the list of journeys of one user                                                     | Create a journey related to a user                                 | -                                                                                      | -                                                                                |
+| journey item     | /api/users/{user}/journeys/{journey}/                          | Return the infos of the journey with the corresponding userId and Id                        | -                                                                  | Modify informations about the journey with the corresponding userId and Id of journey  | Delete the journey with the corresponding userId and Id of journey               |
+| day item         | /api/users/{user}/journeys/{journey}/days/{day}/               | Return the infos of the day with the corresponding userId, journeyId and Id                 | -                                                                  | Modify informations about a day with the corresponding userId, journeyId and Id of day | Delete the day with the corresponding userId, journeyId and Id of day            |
+| days by journey  | /api/users/{user}/journeys/{journey}/days                      | Return a list of days with the corresponding userId and Id of journey                       | Create a day related to the userId and the Id of journey           | -                                                                                      | -                                                                                |
+| image item       | /api/users/{user}/journeys/{journey}/days/{day}/images/{image} | Return the infos of the day with the corresponding userId, journeyId, dayId and Id of image | -                                                                  | Modify informations about the image                                                    | Delete the image with the corresponding userId, journeyId, dayId and Id of image |
+| images by day    | /api/users/{user}/journeys/{journey}/days/{day}/images         | Return a list of days with the corresponding userId, journeyId and Id of day                | Create an image related to the userId, journeyId and the Id of day | -                                                                                      | -                                                                                |
 
 
 
