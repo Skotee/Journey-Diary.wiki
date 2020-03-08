@@ -321,8 +321,7 @@ You can get a maximum of 8.0 points in this section:
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
-|:------: |:Radosław Wojaczek:|:10h:|
+|:------: |:------:|:------:|
 |State diagram, API design |Maëlla Gheraia| 10 hours| 
-|||| 
-|||| 
-|||| 
+|State diagram, API design, Rest conformance|Radosław Wojaczek|10 hours| 
+||Remi|| 
