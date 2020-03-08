@@ -272,11 +272,9 @@ Every API uses the same methods with the same meanings.. Each method in this int
 
 **How our API meets Addressability principle:**
 
- Exposes the interesting aspects of its data set as resources 
-– Each resource is exposed using its URI 
-– The URI can be copied, pasted and distributed 
-–Example: api/users/{user} refers to the information of the user
- • I can send this URI by email, and the receiver can access this information by copying this URI into his browser 
+The URI can be copied, pasted and distributed 
+Example: api/users/{user} refers to the information of the user
+
 
 **How our API meets Connectedness principle:**
 Every resource representation contains links to another resources
@@ -286,15 +284,7 @@ Every resource representation contains links to another resources
 Each request from client to server must contain all of the information necessary to understand the request, and cannot take advantage of any stored context on the server. Session state is therefore kept entirely on the client.
 Every HTTP request happens in complete isolation
 –Server never operates based on information from previous requests, SERVER DOES NOT STORE APPLICATION STATE
-•Eg : In a photo album application if I am in picture 3 ” I cannot request the “ next picture ” but picture 4
-–Server considers each client request in isolation and in terms of the current resource state. However it provides information on which are the future states.
-–Client handles the application workflow
-Statelessness in WWW
-•Originally the WWW is statless
-–GET an URL always should return same website
-•Multiple applications needs state information (login, last accessed, visited pages)
-–Cookies
-–Session id in URL
+•Eg : In a list of days listing if I am in day 3 ” I cannot request the “ next picture ” but day 4
 
 ---
 <details>
@@ -331,7 +321,7 @@ You can get a maximum of 8.0 points in this section:
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
-|:------: |:----------:|:----------------:|
+|:------: |:Radosław Wojaczek:|:10h:|
 |State diagram, API design |Maëlla Gheraia| 10 hours| 
 |||| 
 |||| 
