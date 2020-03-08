@@ -127,7 +127,7 @@ You can get a maximum of 2.5 points after completing this section.
 
 :pencil2: *Draw here your state machine diagram*
 
-![API State Diagram](https://i.imgur.com/Pl5MFsq.png)
+![API State Diagram](https://i.imgur.com/CGGj38r.png)
 
 ## Uniform interface
 
