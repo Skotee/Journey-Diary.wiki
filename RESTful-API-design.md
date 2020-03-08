@@ -332,7 +332,7 @@ You can get a maximum of 8.0 points in this section:
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|State diagram, API design |Maëlla Gheraia| 10 hours| 
 |||| 
 |||| 
 |||| 
