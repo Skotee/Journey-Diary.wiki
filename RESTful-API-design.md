@@ -324,4 +324,4 @@ You can get a maximum of 8.0 points in this section:
 |:------: |:------:|:------:|
 |State diagram, API design |Maëlla Gheraia| 10 hours| 
 |State diagram, API design, Rest conformance|Radosław Wojaczek|10 hours| 
-||Remi|| 
+|API design, apiary | Rémi Viotty | 10 hours| 
