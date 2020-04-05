@@ -53,6 +53,21 @@ A list of all implemented resources. Consider that not all resources that you ha
 
 </details>
 
+__
+
+| Resource         | URI                                                            | GET                                                                                         | POST                                                               | PUT                                                                                    | DELETE                                                                           |
+|------------------|----------------------------------------------------------------|---------------------------------------------------------------------------------------------|--------------------------------------------------------------------|----------------------------------------------------------------------------------------|----------------------------------------------------------------------------------|
+| users collection | /api/users/                                                    | Return a list of users                                                                      | Create a user                                                      | -                                                                                      | -                                                                                |
+| user item        | /api/users/{user}/                                             | Return informations about the user with the corresponding Id                                | -                                                                  | Modify informations about the user                                                     | Delete the user with the corresponding Id of User                                |
+| journeys by user | /api/users/{user}/journeys/                                    | Return the list of journeys of one user                                                     | Create a journey related to a user                                 | -                                                                                      | -                                                                                |
+| journey item     | /api/users/{user}/journeys/{journey}/                          | Return the infos of the journey with the corresponding userId and Id                        | -                                                                  | Modify informations about the journey with the corresponding userId and Id of journey  | Delete the journey with the corresponding userId and Id of journey               |
+| day item         | /api/users/{user}/journeys/{journey}/days/{day}/               | Return the infos of the day with the corresponding userId, journeyId and Id                 | -                                                                  | Modify informations about a day with the corresponding userId, journeyId and Id of day | Delete the day with the corresponding userId, journeyId and Id of day            |
+| days by journey  | /api/users/{user}/journeys/{journey}/days                      | Return a list of days with the corresponding userId and Id of journey                       | Create a day related to the userId and the Id of journey           | -                                                                                      | -                                                                                |
+| image item       | /api/users/{user}/journeys/{journey}/days/{day}/images/{image} | Return the infos of the day with the corresponding userId, journeyId, dayId and Id of image | -                                                                  | Modify informations about the image                                                    | Delete the image with the corresponding userId, journeyId, dayId and Id of image |
+| images by day    | /api/users/{user}/journeys/{journey}/days/{day}/images         | Return a list of days with the corresponding userId, journeyId and Id of day                | Create an image related to the userId, journeyId and the Id of day | -                                                                                      | -                                                                                |
+
+
+
 ---
 
 ---
@@ -202,7 +217,7 @@ In this section you can get a maximum of <strong>12</strong> points:
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Implementation|Rémi VIOTTY|30 hours| 
-|||| 
+|Tests and Readme|Radosław Wojaczek|20 hours| 
 |||| 
 |||| 
 
