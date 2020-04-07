@@ -218,7 +218,7 @@ In this section you can get a maximum of <strong>12</strong> points:
 |:------: |:----------:|:----------------:|
 |Implementation|Rémi VIOTTY|30 hours| 
 |Tests and Readme|Radosław Wojaczek|20 hours| 
-|||| 
+|Tests|Maëlla Gheraia|20 hours| 
 |||| 
 
 
