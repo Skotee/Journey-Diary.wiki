@@ -83,7 +83,7 @@ You can get a maximum of 25 points after completing this section. More detailed 
 <li>Fill the table below with a description of the API resources</li>
 <li>Include a state diagram of your application, in which each resource is a state. Describe also the state transitions. To build this diagram you should reuse the diagram created in DL1. You can use online tools such as <a href="https://www.draw.io/">draw.io or <a href="https://www.lucidchart.com/">lucidchart</a> to create the diagrams. You have an example in the following image</li>
 </ol>
-<img src="https://i.imgur.com/OszFj7E.jpg"></img>
+<img src="https://i.imgur.com/0s2hB0O.png"></img>
 
 
 </bloquote>
@@ -127,7 +127,7 @@ You can get a maximum of 2.5 points after completing this section.
 
 :pencil2: *Draw here your state machine diagram*
 
-![API State Diagram](https://i.imgur.com/OszFj7E.jpg)
+![API State Diagram](https://i.imgur.com/0s2hB0O.png)
 
 ## Uniform interface
 
