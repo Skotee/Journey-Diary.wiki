@@ -192,7 +192,7 @@ Draw the screen workflow of your client (which are the possible screens that you
 ---
 
 :pencil2: *Add your diagrams here*
-
+![Workflow diagram](https://i.imgur.com/n3Uaibf.png)
 ## Client implementation
 
 ---
@@ -271,7 +271,7 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
-|:------: |:----------:|:----------------:|
+|Client design |Radosław Wojaczek|20h|
 |||| 
 |||| 
 |||| 
