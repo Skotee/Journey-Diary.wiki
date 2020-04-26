@@ -79,7 +79,9 @@ People who have a blog can use this API to show their journeys. With the API blo
 Goals of application:
 * Allow the user to keep an adventure journal
 * Allow the other users to check journeys of other people
+
 Why a user would like to use this application:
+
 * Application is simple and user-friendly
 
 ---
