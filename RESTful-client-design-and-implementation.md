@@ -75,6 +75,16 @@ You can get a maximum of 1.0 points in this section:
 
 </details>
 
+**People who have a blog can use this API to show their journeys. With the API blog creators could even use this structure for something else than travel. They could, for example, use the API to describe an event which the duration was of several days or simply use it for their everyday life. Using the API is interesting for blog creators because it will allows them to divide in a clear way a period of several days.
+Goals of application:
+* Allow the user to keep an adventure journal 
+* Allow the other users to check journeys of other people
+Why a user would like to use this application:
+* Application is simple and user-friendly
+**
+
+ You must clarify which are the goals of the application and why a user would like to use this application. 
+You must also state what is the functionality provided by the RESTful API used by this application.
 ---
 
 ### Functional requirements
