@@ -82,9 +82,6 @@ Goals of application:
 Why a user would like to use this application:
 * Application is simple and user-friendly
 **
-
- You must clarify which are the goals of the application and why a user would like to use this application. 
-You must also state what is the functionality provided by the RESTful API used by this application.
 ---
 
 ### Functional requirements
