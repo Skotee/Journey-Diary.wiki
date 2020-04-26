@@ -154,7 +154,8 @@ You can get a maximum of 1.5 points in this section:
 ---
 
 :pencil2: *Add your diagrams here*
-
+![Main page](https://i.imgur.com/IaAfSpv.png)
+![Single page](https://i.imgur.com/ufpFtwN.png)
 ### Screen workflow
 
 ---
