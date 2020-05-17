@@ -74,11 +74,15 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 ---
 
+Explain how you would improve your RESTful API and your client application. Try to develop the ideas, and explain why each improvement is needed
 
+**Ideas to improve client application:**
+* Add more endpoints to API, to make application more useful
 
-:pencil2: *Write here your text*
-
-
+**Ideas to improve client application:**
+* Rewrite application for another framework, for example: ReactJS, Angular or VueJS, to make it more dynamic and easier to maintain code.
+* add option to change user - to make it more universal, also for other users
+* make better design and UI of application - for better looking application
 
 ## Lessons learnt
 
