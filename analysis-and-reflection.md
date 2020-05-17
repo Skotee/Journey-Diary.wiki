@@ -115,15 +115,16 @@ Discuss in this section the things that you would have done differently if you s
 
 
 
-:pencil2: *With the lessons we learned :
-how to design an API before coding. 
-the best practices of the return codes and of the API
-creating database with MySQL Workbench
-use Python / Flask for the API
-testing the API
-testing the database
-what is hypermedia / making hypermedia controls
-*
+:pencil2: 
+<br>With the lessons we learned :
+<br>- how to design an API before coding. 
+<br>- the best practices of the return codes and of the API
+<br>- creating database with MySQL Workbench
+<br>- use Python / Flask for the API
+<br>- testing the API
+<br>- testing the database
+<br>- what is hypermedia / making hypermedia controls
+
 
 
 
@@ -162,7 +163,7 @@ Comment where you encountered the main difficulties while doing your project wor
 
 
 
-:pencil2: *The easiest part of the project was the project design. It was fast and easy for us. The most difficult was the API implementation because it was a lots of work. Otherwise, the exercices helped us a lot to do the project so it wasn’t so hard thanks to them. *
+:pencil2: The easiest part of the project was the project design. It was fast and easy for us. The most difficult was the API implementation because it was a lots of work. Otherwise, the exercices helped us a lot to do the project so it wasn’t so hard thanks to them. 
 
 
 
@@ -205,8 +206,9 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
-|:Comments about the course, Comments about the project: |:Maëlla Gheraia:|:15 minutes:|
-|||| 
+|:-------:|:----------:|:----------------:|
+|Comments about the course, Comments about the project |Maëlla Gheraia|15 minutes|
+|With the lessons we learned|Rémi Viotty|15 minutes| 
 |||| 
 |||| 
 |||| 
