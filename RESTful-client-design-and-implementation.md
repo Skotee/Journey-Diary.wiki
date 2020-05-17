@@ -284,5 +284,5 @@ Draw the screen workflow of your client (which are the possible screens that you
 |**Task** | **Student**|**Estimated time**|
 |:------: |:------:|:------:|
 |Client design |Radosław Wojaczek|20h|
-|||| 
+|Examples of the requests on Postman|Rémi Viotty|2h| 
 |||| 
