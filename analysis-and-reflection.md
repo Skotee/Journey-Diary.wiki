@@ -213,7 +213,7 @@ Make sincere comments about the course. How this course could be improved? What 
 |:-------:|:----------:|:----------------:|
 |Comments about the course, Comments about the project |Maëlla Gheraia|15 minutes|
 |With the lessons we learned|Rémi Viotty|15 minutes| 
-|||| 
+|Ideas, how to improve client and API|Radosław Wojaczek|15 minutes| 
 |||| 
 |||| 
 |||| 
